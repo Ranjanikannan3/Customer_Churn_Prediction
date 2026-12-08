@@ -1,0 +1,1801 @@
+tenure_months,monthly_charges,contract_type,internet_service,tech_support,payment_method,senior_citizen,has_dependents,churn,churn_reason
+2,85.15,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+50,104.56,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+43,99.14,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Price
+4,93.4,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+66,59.73,Two year,DSL,No,Electronic check,0,0,0,Not churned
+16,72.17,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+19,82.95,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+14,133.74,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+25,93.55,Month-to-month,DSL,Yes,Mailed check,0,0,1,Competitor
+13,72.65,Month-to-month,DSL,Yes,Electronic check,0,1,0,Not churned
+26,79.66,Month-to-month,No,Yes,Electronic check,0,0,1,Price
+59,85.83,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+33,70.2,Month-to-month,DSL,No,Bank transfer,0,1,0,Not churned
+67,93.34,Month-to-month,DSL,No,Mailed check,0,1,1,Competitor
+33,102.56,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+20,136.61,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+57,113.21,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+60,82.92,Month-to-month,Fiber optic,Yes,Bank transfer,1,1,0,Not churned
+63,59.65,Two year,DSL,Yes,Credit card,1,0,0,Not churned
+65,44.94,One year,Fiber optic,No,Credit card,1,0,0,Not churned
+2,100.01,One year,Fiber optic,No,Credit card,0,0,1,Low engagement
+37,105.88,Month-to-month,DSL,No,Electronic check,0,0,1,Low engagement
+20,112.53,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+18,83.21,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+18,75.88,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+60,73.44,Month-to-month,Fiber optic,No,Bank transfer,1,0,0,Not churned
+58,96.06,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+16,23.82,One year,DSL,No,Credit card,0,0,1,Competitor
+30,31.76,Month-to-month,No,No,Mailed check,0,0,0,Not churned
+54,20.0,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+11,64.13,Month-to-month,No,No,Electronic check,0,0,1,Price
+46,72.08,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Price
+32,105.08,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+67,76.25,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+54,88.4,Two year,DSL,Yes,Electronic check,1,1,0,Not churned
+17,72.14,Two year,Fiber optic,No,Electronic check,1,1,0,Not churned
+61,62.84,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+58,47.69,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+16,81.41,Two year,Fiber optic,Yes,Bank transfer,1,1,0,Not churned
+38,74.27,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+58,48.62,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+17,61.08,One year,No,No,Mailed check,0,0,0,Not churned
+18,48.31,Month-to-month,DSL,No,Electronic check,0,1,1,Price
+12,53.77,One year,DSL,Yes,Bank transfer,0,1,0,Not churned
+1,106.13,One year,DSL,Yes,Credit card,0,0,0,Not churned
+36,84.42,Two year,Fiber optic,No,Mailed check,1,0,1,Price
+2,88.19,One year,Fiber optic,No,Mailed check,0,0,1,Competitor
+42,51.31,One year,DSL,Yes,Credit card,0,0,0,Not churned
+30,60.68,Month-to-month,DSL,Yes,Electronic check,0,0,1,Competitor
+14,105.57,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+27,57.96,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+2,59.45,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+11,91.71,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+34,104.45,Two year,DSL,Yes,Bank transfer,1,0,0,Not churned
+6,105.89,Month-to-month,Fiber optic,No,Credit card,0,1,1,Competitor
+53,80.57,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+19,59.57,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+67,84.06,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+13,87.85,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Price
+46,69.61,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+38,69.24,Month-to-month,DSL,Yes,Electronic check,0,0,1,Service quality
+67,94.13,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+45,124.2,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Price
+63,33.18,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+34,76.08,Month-to-month,DSL,Yes,Electronic check,0,1,0,Not churned
+16,35.57,Month-to-month,No,Yes,Credit card,0,0,0,Not churned
+14,76.86,One year,Fiber optic,No,Mailed check,0,1,0,Not churned
+63,67.34,Month-to-month,DSL,No,Bank transfer,0,0,1,Competitor
+15,126.02,One year,DSL,No,Credit card,0,0,0,Not churned
+53,88.6,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+38,48.48,One year,Fiber optic,No,Bank transfer,1,0,1,Price
+21,114.08,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+30,36.48,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+58,92.44,Month-to-month,No,No,Mailed check,1,0,1,Price
+33,120.47,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Price
+63,85.19,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+69,93.28,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+22,88.82,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+38,72.2,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+38,82.8,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+40,38.16,Month-to-month,No,Yes,Bank transfer,1,1,1,Service quality
+6,90.01,Month-to-month,DSL,Yes,Bank transfer,0,1,1,Price
+27,58.52,Month-to-month,Fiber optic,No,Credit card,1,0,1,Service quality
+42,97.01,Month-to-month,DSL,Yes,Electronic check,0,0,1,Service quality
+67,67.79,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+18,73.22,One year,DSL,No,Bank transfer,0,1,0,Not churned
+47,70.49,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+56,55.55,Two year,DSL,Yes,Credit card,1,0,0,Not churned
+67,89.11,Month-to-month,DSL,No,Mailed check,0,1,1,Service quality
+13,69.37,One year,DSL,No,Bank transfer,0,1,0,Not churned
+49,49.71,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+23,64.29,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+32,71.23,One year,DSL,No,Electronic check,0,1,1,Service quality
+2,85.68,Two year,Fiber optic,No,Mailed check,0,1,0,Not churned
+53,80.72,Two year,No,No,Credit card,0,0,0,Not churned
+3,63.94,One year,DSL,No,Credit card,1,0,0,Not churned
+27,82.54,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+36,131.53,Month-to-month,DSL,No,Electronic check,0,1,1,Service quality
+49,68.69,Two year,Fiber optic,No,Credit card,1,0,0,Not churned
+34,20.0,Month-to-month,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+61,46.77,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+10,58.93,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+19,104.87,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+19,105.88,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Low engagement
+28,62.98,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,1,Low engagement
+1,80.74,Month-to-month,DSL,Yes,Electronic check,0,0,0,Not churned
+31,72.52,Month-to-month,DSL,Yes,Electronic check,1,0,1,Low engagement
+28,43.83,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+43,77.26,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+42,84.27,Month-to-month,DSL,No,Electronic check,0,1,1,Competitor
+21,48.42,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Low engagement
+31,80.98,Two year,Fiber optic,Yes,Mailed check,1,0,1,Low engagement
+37,103.33,One year,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+61,32.2,Month-to-month,DSL,Yes,Mailed check,0,0,1,Service quality
+6,79.83,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+45,94.75,Two year,Fiber optic,No,Bank transfer,0,1,1,Competitor
+6,100.8,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+20,47.22,Month-to-month,DSL,No,Bank transfer,0,0,1,Competitor
+32,65.34,One year,DSL,No,Bank transfer,0,0,0,Not churned
+59,76.02,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Price
+25,101.53,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Competitor
+36,124.24,Month-to-month,Fiber optic,No,Credit card,1,0,1,Price
+42,80.74,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Low engagement
+55,107.18,Month-to-month,DSL,No,Credit card,0,0,1,Low engagement
+29,70.67,Month-to-month,Fiber optic,Yes,Credit card,1,1,0,Not churned
+41,66.26,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+61,102.17,Two year,DSL,No,Bank transfer,0,0,1,Price
+32,116.0,One year,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+68,122.14,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Price
+29,57.13,Month-to-month,DSL,Yes,Mailed check,0,1,0,Not churned
+32,49.97,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+2,116.9,Month-to-month,DSL,Yes,Electronic check,1,1,1,Competitor
+39,21.96,Month-to-month,DSL,Yes,Credit card,0,0,1,Price
+34,69.77,Month-to-month,DSL,Yes,Mailed check,0,0,1,Competitor
+30,59.54,Month-to-month,DSL,Yes,Electronic check,0,0,0,Not churned
+45,110.26,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+40,78.51,Month-to-month,Fiber optic,Yes,Mailed check,1,0,1,Low engagement
+69,88.5,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Competitor
+30,79.54,Two year,DSL,No,Electronic check,0,0,0,Not churned
+32,68.64,Month-to-month,No,Yes,Electronic check,0,0,0,Not churned
+59,89.68,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+35,51.58,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+19,48.97,Two year,Fiber optic,No,Mailed check,0,1,1,Service quality
+38,64.23,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+37,70.15,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+30,56.78,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+39,77.79,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+42,130.34,Month-to-month,Fiber optic,No,Credit card,0,0,1,Service quality
+70,68.25,Month-to-month,DSL,No,Bank transfer,0,0,1,Low engagement
+6,97.61,Month-to-month,Fiber optic,No,Credit card,0,1,1,Competitor
+66,67.45,One year,No,Yes,Electronic check,1,0,0,Not churned
+36,104.27,Month-to-month,Fiber optic,No,Credit card,0,1,1,Price
+28,46.25,Month-to-month,Fiber optic,Yes,Electronic check,0,1,1,Low engagement
+44,97.55,Two year,DSL,No,Mailed check,0,0,0,Not churned
+9,83.89,One year,DSL,No,Mailed check,0,0,0,Not churned
+54,85.38,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Low engagement
+7,43.42,One year,No,No,Mailed check,0,1,1,Service quality
+31,63.39,Month-to-month,DSL,No,Mailed check,0,0,1,Low engagement
+15,109.11,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Service quality
+22,36.77,Month-to-month,No,Yes,Mailed check,1,0,1,Service quality
+34,64.81,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+1,86.4,Month-to-month,No,Yes,Credit card,0,1,0,Not churned
+64,124.17,Two year,DSL,Yes,Bank transfer,1,0,0,Not churned
+55,105.22,Month-to-month,No,Yes,Credit card,0,0,1,Competitor
+70,109.29,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+6,63.32,One year,Fiber optic,No,Bank transfer,1,0,1,Price
+13,79.78,Month-to-month,No,No,Mailed check,1,0,1,Service quality
+36,56.38,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+62,67.27,One year,DSL,Yes,Mailed check,1,1,0,Not churned
+22,77.74,One year,DSL,Yes,Credit card,0,0,0,Not churned
+22,56.0,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+61,107.9,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+1,76.04,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Competitor
+69,65.77,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+14,52.86,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+23,106.32,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+24,91.22,Month-to-month,No,Yes,Electronic check,0,0,1,Service quality
+65,67.51,Month-to-month,DSL,No,Credit card,0,0,1,Price
+60,44.63,One year,DSL,No,Electronic check,0,0,0,Not churned
+25,94.63,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Service quality
+25,70.71,Two year,DSL,Yes,Mailed check,0,0,1,Price
+59,98.52,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+21,75.1,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+58,110.13,One year,Fiber optic,No,Electronic check,0,0,1,Service quality
+59,73.36,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+48,114.35,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+54,94.74,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+17,41.11,Month-to-month,No,Yes,Electronic check,0,0,1,Low engagement
+41,67.36,Month-to-month,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+10,113.66,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Price
+5,81.72,Two year,Fiber optic,No,Bank transfer,0,0,1,Price
+31,61.66,Month-to-month,Fiber optic,No,Credit card,1,0,1,Price
+22,77.09,Two year,DSL,No,Credit card,1,0,0,Not churned
+11,103.62,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+38,84.3,Two year,Fiber optic,Yes,Mailed check,1,1,0,Not churned
+63,70.13,Month-to-month,Fiber optic,No,Credit card,1,0,1,Service quality
+18,32.62,One year,Fiber optic,No,Credit card,0,0,1,Service quality
+13,116.89,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+63,51.75,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Service quality
+3,101.41,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+43,36.2,Month-to-month,DSL,No,Electronic check,0,1,0,Not churned
+41,61.1,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+34,53.27,Two year,Fiber optic,No,Credit card,0,1,0,Not churned
+31,96.33,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Price
+2,60.48,Month-to-month,No,Yes,Bank transfer,0,1,1,Price
+62,89.13,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+5,118.53,One year,DSL,Yes,Credit card,0,0,0,Not churned
+12,78.08,Month-to-month,No,No,Electronic check,0,0,0,Not churned
+64,52.74,One year,DSL,No,Mailed check,0,0,0,Not churned
+26,67.09,Two year,DSL,Yes,Electronic check,0,1,0,Not churned
+34,49.79,Month-to-month,DSL,Yes,Bank transfer,1,0,1,Price
+47,95.95,Month-to-month,Fiber optic,No,Credit card,0,1,1,Competitor
+41,92.41,One year,DSL,No,Electronic check,0,0,1,Service quality
+68,82.57,Month-to-month,DSL,Yes,Electronic check,1,0,1,Low engagement
+68,48.48,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+19,20.04,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+55,66.06,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+50,66.77,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+18,50.51,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+11,52.54,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+59,65.52,Month-to-month,DSL,Yes,Credit card,0,0,1,Low engagement
+54,94.61,One year,DSL,No,Electronic check,0,0,0,Not churned
+27,22.69,One year,DSL,Yes,Electronic check,0,0,1,Service quality
+22,62.52,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+50,97.45,Month-to-month,DSL,No,Credit card,0,0,1,Price
+18,20.49,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+34,70.96,Two year,Fiber optic,No,Mailed check,0,0,1,Price
+17,75.78,One year,DSL,Yes,Bank transfer,1,1,0,Not churned
+45,77.58,Month-to-month,DSL,No,Mailed check,0,1,1,Price
+27,120.43,One year,No,Yes,Bank transfer,0,0,1,Service quality
+48,74.3,Two year,DSL,No,Mailed check,0,0,0,Not churned
+24,57.74,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+46,63.75,Two year,Fiber optic,No,Credit card,0,0,1,Competitor
+45,76.0,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+33,52.04,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+40,36.37,One year,No,No,Electronic check,0,0,0,Not churned
+13,54.8,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+54,67.85,Month-to-month,Fiber optic,No,Credit card,1,0,1,Price
+52,116.33,Month-to-month,Fiber optic,No,Credit card,1,0,1,Low engagement
+22,59.02,Month-to-month,DSL,No,Electronic check,0,1,1,Low engagement
+31,59.85,Month-to-month,Fiber optic,No,Credit card,1,1,1,Price
+70,40.47,Month-to-month,DSL,Yes,Electronic check,0,0,1,Competitor
+10,108.5,One year,DSL,Yes,Credit card,0,0,1,Service quality
+40,84.2,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
+39,95.14,Month-to-month,DSL,Yes,Mailed check,0,1,1,Competitor
+49,86.75,Two year,Fiber optic,Yes,Electronic check,1,0,1,Low engagement
+33,57.2,Month-to-month,No,No,Electronic check,0,0,0,Not churned
+50,80.19,Two year,No,No,Credit card,0,0,0,Not churned
+9,50.29,Month-to-month,DSL,No,Electronic check,0,1,1,Competitor
+11,86.84,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+39,104.95,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+11,139.61,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+2,52.86,Month-to-month,No,No,Mailed check,1,1,0,Not churned
+34,105.87,Two year,Fiber optic,No,Electronic check,1,1,1,Service quality
+51,96.97,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+38,45.91,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+64,81.11,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+20,109.08,Two year,Fiber optic,No,Bank transfer,1,0,0,Not churned
+33,59.29,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+13,86.04,Month-to-month,No,Yes,Mailed check,0,0,0,Not churned
+19,71.04,Month-to-month,No,No,Bank transfer,1,0,1,Competitor
+37,83.83,Two year,DSL,Yes,Mailed check,1,0,0,Not churned
+44,56.8,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+48,77.3,One year,DSL,No,Electronic check,0,0,1,Competitor
+19,87.03,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+17,61.52,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+30,54.37,Month-to-month,DSL,Yes,Electronic check,0,1,0,Not churned
+16,73.38,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+17,62.47,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+69,75.91,Month-to-month,DSL,No,Bank transfer,1,0,1,Low engagement
+25,56.11,Month-to-month,DSL,No,Bank transfer,0,0,1,Service quality
+53,97.41,Month-to-month,No,No,Mailed check,0,0,0,Not churned
+23,81.78,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Competitor
+3,39.76,Two year,No,Yes,Mailed check,1,0,1,Price
+4,111.41,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+71,54.19,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+27,66.55,One year,Fiber optic,No,Credit card,0,1,0,Not churned
+1,103.77,Month-to-month,DSL,Yes,Bank transfer,1,0,1,Service quality
+28,55.15,One year,DSL,No,Credit card,0,0,0,Not churned
+20,126.54,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+49,20.0,One year,No,No,Bank transfer,0,0,0,Not churned
+67,20.0,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+65,80.59,Two year,DSL,No,Electronic check,0,0,0,Not churned
+6,39.11,Month-to-month,DSL,Yes,Credit card,0,0,1,Service quality
+1,77.03,Month-to-month,Fiber optic,No,Credit card,1,0,1,Service quality
+62,53.93,Month-to-month,Fiber optic,Yes,Credit card,0,1,1,Price
+13,67.48,Month-to-month,DSL,No,Bank transfer,0,1,0,Not churned
+11,82.23,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+69,77.49,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+13,68.66,One year,Fiber optic,No,Mailed check,0,0,1,Price
+62,63.13,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+57,69.68,One year,DSL,Yes,Credit card,0,0,0,Not churned
+15,57.88,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+65,104.49,Month-to-month,DSL,No,Mailed check,1,0,1,Competitor
+46,48.4,One year,No,Yes,Electronic check,1,1,0,Not churned
+34,81.88,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+36,83.3,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Price
+3,30.58,One year,DSL,No,Electronic check,0,0,1,Price
+63,82.97,One year,Fiber optic,No,Bank transfer,0,0,1,Competitor
+23,103.35,Two year,No,Yes,Electronic check,0,0,0,Not churned
+21,69.51,Month-to-month,DSL,Yes,Mailed check,0,0,1,Service quality
+2,91.86,Month-to-month,DSL,Yes,Electronic check,0,0,1,Service quality
+19,73.34,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+26,79.03,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+4,96.37,Month-to-month,No,Yes,Mailed check,0,1,0,Not churned
+48,70.84,Two year,DSL,No,Electronic check,1,1,1,Price
+11,89.14,One year,Fiber optic,Yes,Bank transfer,1,0,1,Service quality
+20,36.2,Month-to-month,DSL,Yes,Electronic check,1,0,1,Competitor
+35,77.51,One year,No,No,Bank transfer,0,0,0,Not churned
+47,30.69,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Service quality
+14,64.6,One year,Fiber optic,Yes,Electronic check,1,0,0,Not churned
+67,57.92,One year,No,Yes,Mailed check,0,0,0,Not churned
+38,85.35,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+34,64.43,Two year,Fiber optic,No,Mailed check,1,0,1,Price
+54,121.49,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+15,65.17,Month-to-month,DSL,Yes,Credit card,0,1,1,Price
+21,48.48,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Price
+67,22.87,Two year,No,No,Credit card,0,0,0,Not churned
+51,74.37,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+69,66.62,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+46,94.24,Month-to-month,Fiber optic,Yes,Bank transfer,1,1,1,Competitor
+10,96.84,Month-to-month,Fiber optic,Yes,Electronic check,1,0,1,Service quality
+55,94.23,Two year,DSL,No,Bank transfer,0,0,1,Low engagement
+65,51.97,Month-to-month,DSL,No,Electronic check,0,1,1,Service quality
+9,43.92,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+22,64.41,One year,No,Yes,Credit card,1,0,0,Not churned
+57,52.25,One year,DSL,No,Electronic check,0,1,0,Not churned
+10,78.35,One year,DSL,No,Credit card,0,1,0,Not churned
+70,67.5,Two year,No,No,Bank transfer,1,1,0,Not churned
+9,92.85,One year,Fiber optic,No,Credit card,0,1,1,Price
+2,61.85,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+55,28.68,Two year,DSL,Yes,Bank transfer,0,1,0,Not churned
+1,92.13,One year,DSL,No,Bank transfer,0,0,0,Not churned
+7,139.32,Two year,DSL,No,Electronic check,1,1,1,Price
+49,90.96,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+55,36.04,Month-to-month,Fiber optic,Yes,Credit card,1,0,0,Not churned
+64,37.8,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Competitor
+18,115.06,One year,Fiber optic,No,Electronic check,0,1,0,Not churned
+59,71.57,Two year,Fiber optic,No,Mailed check,1,0,1,Service quality
+31,74.72,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+56,60.63,Month-to-month,DSL,No,Mailed check,0,0,1,Price
+11,99.81,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+53,80.26,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+47,44.87,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+30,62.43,Month-to-month,DSL,Yes,Electronic check,1,0,0,Not churned
+33,67.75,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Price
+13,63.12,Month-to-month,No,No,Electronic check,0,1,0,Not churned
+29,93.56,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+44,53.18,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+58,64.25,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+43,116.06,One year,No,Yes,Bank transfer,0,0,1,Low engagement
+34,118.49,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+52,122.53,One year,DSL,No,Electronic check,1,1,0,Not churned
+50,85.46,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+69,95.99,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Price
+57,55.06,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+6,57.5,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+45,37.78,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+52,87.44,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+70,92.96,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+55,89.93,Month-to-month,No,No,Credit card,0,0,1,Price
+40,66.84,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+4,65.55,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+16,98.85,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+55,49.83,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+40,80.2,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+50,105.82,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+18,88.43,One year,DSL,No,Mailed check,0,0,0,Not churned
+58,85.3,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+6,87.95,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+71,86.98,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Low engagement
+55,71.75,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+50,33.13,Two year,Fiber optic,No,Credit card,1,0,0,Not churned
+20,28.43,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+58,81.87,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+23,69.21,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+61,120.5,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+72,78.71,One year,Fiber optic,No,Credit card,0,0,1,Service quality
+62,129.17,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+29,54.35,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+66,111.36,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+32,87.9,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+60,109.39,One year,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+67,54.37,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+28,55.97,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+57,62.22,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+71,113.36,Month-to-month,DSL,Yes,Credit card,0,0,1,Service quality
+62,88.3,Month-to-month,DSL,Yes,Mailed check,0,1,0,Not churned
+15,107.19,Month-to-month,Fiber optic,No,Credit card,0,0,1,Service quality
+34,48.48,Month-to-month,No,Yes,Mailed check,0,0,0,Not churned
+33,117.28,Month-to-month,Fiber optic,Yes,Mailed check,1,0,1,Competitor
+16,107.11,Month-to-month,No,No,Bank transfer,0,0,0,Not churned
+16,60.22,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+5,57.15,One year,No,No,Electronic check,0,1,0,Not churned
+50,74.1,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+6,89.4,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+10,70.92,Two year,Fiber optic,No,Credit card,1,0,0,Not churned
+10,91.19,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+38,46.05,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+20,108.6,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+33,105.07,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+56,97.56,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Competitor
+26,49.46,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+17,99.57,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+6,47.5,Two year,No,No,Bank transfer,0,0,0,Not churned
+31,109.97,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+59,43.79,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+33,70.12,Month-to-month,DSL,Yes,Mailed check,0,0,1,Price
+20,96.14,One year,Fiber optic,Yes,Electronic check,0,0,1,Price
+23,49.04,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+2,27.35,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+13,62.01,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+8,63.06,Month-to-month,No,Yes,Bank transfer,0,0,1,Competitor
+20,63.48,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+68,78.07,One year,Fiber optic,No,Electronic check,1,0,0,Not churned
+62,73.03,Two year,No,Yes,Mailed check,1,0,0,Not churned
+55,76.24,Two year,Fiber optic,Yes,Credit card,1,0,0,Not churned
+72,52.95,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+23,63.42,One year,No,No,Electronic check,0,1,0,Not churned
+27,85.25,One year,No,Yes,Credit card,0,1,1,Service quality
+3,51.01,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Service quality
+34,45.81,One year,DSL,No,Bank transfer,0,0,0,Not churned
+38,73.22,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+25,130.53,One year,DSL,Yes,Bank transfer,1,1,0,Not churned
+49,128.97,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+27,20.0,Two year,DSL,Yes,Credit card,0,1,0,Not churned
+33,63.06,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+50,70.59,Month-to-month,DSL,No,Electronic check,0,1,1,Service quality
+50,70.99,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+53,72.86,Month-to-month,DSL,No,Bank transfer,0,0,1,Service quality
+50,58.96,One year,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+23,69.11,Two year,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+17,45.04,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+11,33.74,Two year,No,No,Bank transfer,1,0,1,Competitor
+24,46.26,Month-to-month,No,Yes,Credit card,0,1,0,Not churned
+51,73.98,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+61,90.25,Month-to-month,Fiber optic,No,Bank transfer,1,0,0,Not churned
+32,133.16,Two year,DSL,Yes,Credit card,1,0,1,Competitor
+6,57.42,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+66,98.83,Month-to-month,Fiber optic,No,Credit card,1,0,1,Price
+60,72.89,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+30,65.08,Two year,No,Yes,Mailed check,0,0,0,Not churned
+45,91.48,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+2,70.9,Month-to-month,DSL,Yes,Electronic check,1,0,1,Competitor
+30,55.28,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+53,56.3,One year,DSL,No,Electronic check,1,0,0,Not churned
+54,50.1,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+71,47.55,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Price
+37,85.84,One year,Fiber optic,Yes,Mailed check,0,0,1,Service quality
+34,79.67,Month-to-month,No,No,Mailed check,0,0,1,Service quality
+39,46.66,One year,No,Yes,Bank transfer,0,1,0,Not churned
+69,37.25,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+9,98.28,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Price
+12,69.68,Two year,No,No,Mailed check,0,0,0,Not churned
+58,71.1,One year,DSL,Yes,Mailed check,0,1,0,Not churned
+16,70.31,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+46,71.14,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+25,51.68,Month-to-month,No,No,Bank transfer,0,0,1,Low engagement
+55,103.36,Month-to-month,DSL,No,Credit card,1,0,1,Price
+30,101.38,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+12,78.04,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+65,20.0,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+1,75.57,Two year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+71,75.63,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Price
+4,90.15,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Competitor
+37,86.79,One year,No,Yes,Mailed check,0,0,0,Not churned
+66,105.05,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,1,Competitor
+51,69.63,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+16,20.0,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+46,120.05,One year,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+16,123.72,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Price
+62,89.18,Month-to-month,DSL,Yes,Mailed check,0,0,1,Service quality
+5,34.92,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+8,95.95,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+52,73.7,Two year,DSL,Yes,Mailed check,0,0,0,Not churned
+41,44.36,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+54,93.0,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+59,141.03,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+6,78.76,One year,No,Yes,Electronic check,0,1,0,Not churned
+56,74.59,Two year,DSL,No,Electronic check,1,1,0,Not churned
+28,47.81,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+56,64.63,Month-to-month,No,Yes,Credit card,0,0,0,Not churned
+15,121.68,Month-to-month,No,Yes,Bank transfer,1,1,1,Low engagement
+71,67.81,One year,DSL,No,Mailed check,0,0,0,Not churned
+35,61.36,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+3,62.14,Month-to-month,DSL,Yes,Bank transfer,1,0,0,Not churned
+52,83.22,One year,No,Yes,Bank transfer,0,1,0,Not churned
+8,47.72,One year,Fiber optic,No,Bank transfer,0,1,1,Competitor
+44,86.75,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+12,54.75,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+16,91.43,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+42,117.98,Two year,DSL,Yes,Credit card,0,0,0,Not churned
+42,62.02,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+32,83.56,One year,DSL,No,Mailed check,0,0,0,Not churned
+21,96.71,Two year,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+5,92.38,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+25,88.38,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+21,107.88,Month-to-month,Fiber optic,No,Mailed check,1,1,1,Competitor
+72,20.0,Month-to-month,DSL,No,Electronic check,1,1,1,Low engagement
+29,71.36,Month-to-month,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+39,51.5,One year,DSL,No,Mailed check,0,0,0,Not churned
+37,85.2,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+67,109.47,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
+55,81.8,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+40,61.47,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+36,90.63,Month-to-month,No,No,Electronic check,0,0,1,Competitor
+65,134.75,Two year,Fiber optic,No,Electronic check,0,1,1,Competitor
+60,69.94,Two year,No,No,Mailed check,0,1,0,Not churned
+50,71.52,Month-to-month,Fiber optic,No,Electronic check,0,1,0,Not churned
+39,87.0,Month-to-month,DSL,No,Electronic check,0,1,1,Competitor
+8,72.71,Month-to-month,DSL,Yes,Bank transfer,0,1,0,Not churned
+26,99.82,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+51,46.47,Month-to-month,DSL,No,Electronic check,1,1,0,Not churned
+59,61.74,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+49,20.0,Month-to-month,No,Yes,Electronic check,1,0,1,Price
+14,77.41,Month-to-month,DSL,Yes,Mailed check,0,1,0,Not churned
+16,81.1,Month-to-month,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+65,57.08,One year,No,Yes,Electronic check,0,0,1,Low engagement
+26,53.69,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+49,82.17,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+15,143.18,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+69,42.98,Month-to-month,No,No,Electronic check,0,0,1,Price
+20,86.85,Two year,DSL,Yes,Electronic check,0,1,0,Not churned
+16,70.12,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+20,20.0,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+17,97.71,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Competitor
+7,78.44,Month-to-month,DSL,No,Mailed check,0,1,1,Price
+33,56.64,Month-to-month,DSL,Yes,Mailed check,0,1,1,Service quality
+42,72.37,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+11,59.5,Month-to-month,DSL,No,Credit card,0,0,1,Price
+34,109.55,Two year,Fiber optic,No,Mailed check,0,1,0,Not churned
+3,53.93,One year,No,No,Mailed check,0,0,1,Service quality
+40,34.17,One year,Fiber optic,No,Bank transfer,1,0,1,Low engagement
+26,73.78,One year,Fiber optic,No,Electronic check,1,1,0,Not churned
+49,57.45,Two year,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+55,119.06,Month-to-month,Fiber optic,Yes,Credit card,1,0,0,Not churned
+12,69.94,Month-to-month,No,Yes,Electronic check,0,0,0,Not churned
+65,108.25,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+57,71.93,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+17,38.75,One year,Fiber optic,No,Electronic check,0,0,1,Low engagement
+32,133.94,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+68,58.83,Month-to-month,DSL,No,Bank transfer,0,1,1,Low engagement
+64,63.11,Month-to-month,No,No,Mailed check,0,0,0,Not churned
+6,107.71,Month-to-month,DSL,No,Mailed check,0,1,1,Price
+65,106.76,Month-to-month,DSL,No,Mailed check,0,1,0,Not churned
+6,90.1,One year,DSL,No,Electronic check,0,0,1,Price
+24,88.17,Month-to-month,DSL,No,Credit card,0,1,1,Price
+51,124.87,Two year,Fiber optic,No,Mailed check,0,0,1,Service quality
+60,117.77,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+5,99.75,Month-to-month,DSL,No,Credit card,0,0,1,Price
+70,80.82,One year,DSL,Yes,Bank transfer,1,1,0,Not churned
+70,20.71,Month-to-month,No,No,Mailed check,0,0,0,Not churned
+28,85.47,Two year,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+20,64.42,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+8,121.82,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+10,72.96,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Price
+5,70.58,One year,DSL,No,Bank transfer,0,0,0,Not churned
+56,68.67,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+31,91.37,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+31,68.21,Month-to-month,Fiber optic,No,Credit card,1,0,0,Not churned
+19,93.53,Two year,Fiber optic,No,Mailed check,0,0,1,Price
+65,111.53,Month-to-month,Fiber optic,No,Credit card,0,0,1,Low engagement
+38,80.86,Two year,Fiber optic,No,Bank transfer,1,0,0,Not churned
+36,96.5,One year,DSL,Yes,Mailed check,0,1,0,Not churned
+28,94.52,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+1,94.96,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+12,38.93,Month-to-month,Fiber optic,No,Electronic check,0,1,0,Not churned
+12,58.02,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+31,87.06,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+8,88.63,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Competitor
+65,80.39,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+14,20.0,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+42,52.05,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Competitor
+20,26.74,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Competitor
+7,118.71,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Service quality
+6,36.9,Month-to-month,DSL,Yes,Electronic check,1,1,1,Price
+35,79.15,Month-to-month,DSL,No,Credit card,0,0,1,Price
+64,96.54,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+53,53.57,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+49,43.52,Month-to-month,DSL,Yes,Credit card,0,1,1,Price
+46,71.79,Month-to-month,No,Yes,Credit card,0,0,1,Price
+32,20.38,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+51,72.54,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
+65,58.68,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+39,84.94,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Low engagement
+45,24.51,Two year,DSL,No,Mailed check,1,0,0,Not churned
+14,91.28,Month-to-month,Fiber optic,No,Electronic check,1,1,1,Price
+50,99.82,Month-to-month,No,Yes,Bank transfer,0,0,1,Low engagement
+8,53.36,Month-to-month,DSL,No,Mailed check,0,0,1,Service quality
+52,84.49,Month-to-month,Fiber optic,Yes,Electronic check,0,1,1,Price
+72,73.77,One year,DSL,No,Electronic check,0,0,0,Not churned
+32,114.84,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+38,94.14,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+22,73.22,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+55,32.1,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+64,41.45,Two year,DSL,No,Credit card,0,0,0,Not churned
+12,63.38,Month-to-month,DSL,No,Mailed check,0,0,1,Low engagement
+27,54.1,Month-to-month,No,Yes,Credit card,0,0,0,Not churned
+27,58.46,Month-to-month,Fiber optic,No,Credit card,1,0,1,Low engagement
+32,103.53,One year,DSL,No,Credit card,0,1,0,Not churned
+2,79.77,One year,DSL,No,Credit card,0,0,1,Competitor
+20,100.53,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+36,75.58,Two year,DSL,No,Mailed check,0,1,0,Not churned
+40,71.92,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+56,57.96,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+39,45.28,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+4,78.82,Month-to-month,DSL,Yes,Mailed check,0,0,1,Price
+32,110.27,Two year,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+32,73.45,Month-to-month,DSL,Yes,Mailed check,0,0,1,Price
+26,93.78,One year,DSL,Yes,Electronic check,0,1,0,Not churned
+21,50.38,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Service quality
+40,66.91,Two year,DSL,Yes,Credit card,0,0,0,Not churned
+34,74.53,Two year,DSL,No,Electronic check,0,0,0,Not churned
+28,80.74,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+71,74.03,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+57,74.52,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+11,69.46,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+12,87.66,Two year,DSL,No,Electronic check,0,0,0,Not churned
+20,85.21,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+52,65.23,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+15,54.3,Two year,DSL,Yes,Mailed check,0,0,1,Price
+16,55.96,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+72,117.57,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Service quality
+68,83.29,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+51,98.05,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+28,95.61,Month-to-month,DSL,No,Bank transfer,0,1,1,Price
+47,77.39,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+24,83.62,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+2,85.46,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+65,37.38,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+72,85.77,One year,Fiber optic,Yes,Electronic check,1,0,0,Not churned
+4,58.13,Month-to-month,Fiber optic,No,Credit card,0,0,1,Low engagement
+41,56.65,Two year,Fiber optic,No,Credit card,0,0,1,Service quality
+71,82.21,Two year,DSL,Yes,Credit card,0,1,0,Not churned
+59,144.65,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Service quality
+67,32.81,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+58,24.1,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+48,77.58,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Price
+37,25.07,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+42,71.42,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+2,22.84,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+38,86.24,Month-to-month,DSL,Yes,Electronic check,0,0,0,Not churned
+3,73.53,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+7,51.82,One year,Fiber optic,No,Bank transfer,0,0,1,Price
+60,105.38,Month-to-month,DSL,No,Electronic check,0,0,1,Low engagement
+7,79.75,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+41,90.72,Month-to-month,DSL,No,Credit card,1,0,0,Not churned
+50,45.66,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+2,84.32,One year,DSL,No,Electronic check,0,0,0,Not churned
+69,46.47,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+30,134.38,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+37,98.13,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+68,79.58,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Competitor
+1,102.3,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+9,78.98,One year,No,Yes,Mailed check,1,0,0,Not churned
+60,70.54,One year,No,No,Bank transfer,0,0,0,Not churned
+23,78.83,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+60,30.11,One year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+67,63.94,Two year,DSL,Yes,Credit card,0,0,0,Not churned
+25,80.63,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+1,56.66,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Low engagement
+49,127.31,Two year,No,Yes,Mailed check,0,1,0,Not churned
+58,65.97,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+11,81.31,One year,Fiber optic,Yes,Credit card,1,0,1,Low engagement
+19,124.7,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Service quality
+12,94.88,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+44,128.71,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+52,79.03,One year,DSL,No,Credit card,1,0,0,Not churned
+3,37.2,One year,No,No,Electronic check,1,1,0,Not churned
+37,20.0,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+53,43.77,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+43,80.38,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+71,98.41,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+38,99.96,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+68,41.65,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+68,57.98,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+13,86.22,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+57,20.0,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+45,52.22,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+65,80.45,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+18,79.08,One year,DSL,No,Credit card,0,0,0,Not churned
+21,98.1,Two year,Fiber optic,Yes,Credit card,0,0,1,Price
+30,77.22,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+71,66.64,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+72,52.02,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+59,82.28,One year,Fiber optic,No,Mailed check,0,0,1,Price
+4,67.43,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+8,93.84,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+49,40.58,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+7,119.45,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Competitor
+70,56.88,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+14,64.53,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+68,92.64,Month-to-month,Fiber optic,No,Credit card,0,0,1,Low engagement
+25,90.89,Month-to-month,Fiber optic,No,Credit card,0,0,1,Low engagement
+19,88.22,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Price
+16,59.52,Two year,DSL,No,Electronic check,0,0,0,Not churned
+56,20.7,Month-to-month,DSL,No,Bank transfer,0,1,0,Not churned
+4,70.27,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+43,92.35,Month-to-month,Fiber optic,No,Mailed check,1,1,1,Price
+33,85.66,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+40,98.5,One year,DSL,No,Electronic check,0,0,0,Not churned
+19,65.43,Month-to-month,DSL,No,Mailed check,1,1,1,Service quality
+5,54.91,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Price
+34,44.59,One year,No,No,Bank transfer,1,0,0,Not churned
+23,89.13,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+57,80.35,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+25,73.44,Month-to-month,No,Yes,Bank transfer,0,0,0,Not churned
+24,72.89,Month-to-month,DSL,Yes,Bank transfer,0,1,1,Competitor
+28,67.71,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+3,64.59,Month-to-month,Fiber optic,No,Electronic check,0,1,0,Not churned
+36,91.42,One year,No,No,Mailed check,0,0,0,Not churned
+61,55.39,Two year,Fiber optic,No,Credit card,0,1,0,Not churned
+37,112.91,One year,DSL,No,Bank transfer,1,0,0,Not churned
+36,112.83,Month-to-month,DSL,Yes,Electronic check,0,0,0,Not churned
+36,117.99,Month-to-month,No,No,Credit card,0,1,1,Service quality
+18,105.89,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+8,60.41,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Competitor
+67,98.46,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+57,72.35,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+53,77.94,One year,Fiber optic,No,Bank transfer,0,0,1,Service quality
+5,86.61,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+31,69.44,Two year,DSL,No,Bank transfer,1,0,0,Not churned
+1,74.97,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+25,93.47,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+8,98.73,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Service quality
+6,94.75,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+34,138.41,Month-to-month,No,No,Bank transfer,0,1,1,Price
+21,128.23,Month-to-month,DSL,Yes,Bank transfer,0,1,0,Not churned
+71,77.52,Month-to-month,No,No,Credit card,0,0,1,Price
+52,78.46,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+26,85.78,Month-to-month,DSL,No,Electronic check,1,0,1,Price
+6,91.25,One year,Fiber optic,No,Bank transfer,1,0,0,Not churned
+47,115.5,Two year,DSL,Yes,Credit card,0,0,0,Not churned
+28,57.91,One year,No,No,Bank transfer,0,0,0,Not churned
+28,59.98,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+43,72.35,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+30,150.89,One year,Fiber optic,No,Credit card,0,1,0,Not churned
+54,108.48,One year,DSL,No,Bank transfer,0,0,0,Not churned
+64,35.42,One year,Fiber optic,No,Electronic check,0,1,1,Service quality
+54,78.23,Month-to-month,No,Yes,Credit card,0,0,0,Not churned
+71,29.25,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+22,86.01,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+22,70.49,Month-to-month,DSL,Yes,Mailed check,0,0,1,Service quality
+24,108.58,Two year,DSL,Yes,Mailed check,0,0,0,Not churned
+14,108.89,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+12,118.25,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+14,84.64,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+53,92.39,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+37,105.55,Two year,No,No,Credit card,1,1,1,Service quality
+20,92.49,Month-to-month,DSL,No,Electronic check,0,1,1,Service quality
+48,56.15,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+35,53.17,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+1,89.11,Month-to-month,DSL,Yes,Credit card,0,0,1,Competitor
+65,35.04,One year,DSL,No,Credit card,0,0,0,Not churned
+28,117.83,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+1,52.85,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+14,106.37,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+62,70.72,Month-to-month,No,No,Bank transfer,0,0,1,Service quality
+47,37.49,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+54,82.14,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+24,67.77,Month-to-month,No,No,Electronic check,0,0,1,Service quality
+47,42.38,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+23,102.63,Two year,Fiber optic,Yes,Credit card,1,0,0,Not churned
+30,78.28,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+13,73.72,Two year,DSL,Yes,Mailed check,0,1,0,Not churned
+45,118.65,Two year,No,No,Mailed check,0,0,0,Not churned
+44,38.25,Two year,DSL,No,Mailed check,1,1,0,Not churned
+69,114.13,Month-to-month,DSL,No,Electronic check,0,1,0,Not churned
+49,93.41,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+7,85.47,Month-to-month,Fiber optic,Yes,Electronic check,1,0,1,Price
+20,20.0,Month-to-month,No,Yes,Credit card,0,1,1,Price
+5,88.13,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+21,67.04,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+25,115.92,One year,DSL,No,Electronic check,0,0,1,Low engagement
+68,73.48,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+8,39.2,Month-to-month,DSL,Yes,Mailed check,1,0,0,Not churned
+38,61.29,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+67,63.67,One year,DSL,No,Bank transfer,0,0,0,Not churned
+23,84.34,Month-to-month,DSL,Yes,Bank transfer,0,1,1,Service quality
+57,67.44,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+24,103.35,One year,DSL,Yes,Mailed check,0,0,1,Price
+12,94.13,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+43,60.87,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+27,123.27,One year,No,No,Credit card,0,0,0,Not churned
+1,82.06,One year,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+30,50.04,Month-to-month,DSL,No,Credit card,1,0,1,Competitor
+29,60.5,Month-to-month,No,Yes,Mailed check,0,0,0,Not churned
+69,110.12,Month-to-month,No,No,Electronic check,0,0,0,Not churned
+62,108.02,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+24,97.75,One year,DSL,No,Electronic check,0,0,0,Not churned
+54,51.3,Month-to-month,No,Yes,Mailed check,0,0,1,Competitor
+35,56.54,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+66,63.29,Month-to-month,Fiber optic,No,Credit card,0,0,1,Service quality
+39,114.59,Month-to-month,No,No,Bank transfer,0,0,1,Service quality
+7,74.99,Month-to-month,Fiber optic,No,Credit card,0,1,1,Low engagement
+57,92.2,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+49,36.56,Month-to-month,No,No,Credit card,0,0,1,Competitor
+63,20.0,Two year,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+52,73.23,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+49,88.22,Two year,DSL,No,Credit card,0,1,0,Not churned
+26,79.08,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+27,84.92,Month-to-month,DSL,Yes,Electronic check,1,0,0,Not churned
+28,70.37,Month-to-month,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+17,80.45,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+51,86.14,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+29,66.2,One year,DSL,No,Bank transfer,0,0,0,Not churned
+70,42.98,Two year,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+42,67.64,Month-to-month,DSL,Yes,Electronic check,0,1,0,Not churned
+22,107.18,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Competitor
+56,20.0,Two year,DSL,Yes,Mailed check,1,0,0,Not churned
+33,58.94,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+70,74.93,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Competitor
+58,39.0,One year,DSL,Yes,Credit card,0,0,1,Price
+63,114.81,Month-to-month,No,No,Electronic check,1,0,0,Not churned
+70,70.36,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+57,82.93,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+68,55.28,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+65,59.73,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
+11,72.06,Two year,DSL,Yes,Electronic check,0,0,1,Service quality
+51,63.07,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Competitor
+41,61.16,One year,DSL,No,Electronic check,0,0,0,Not churned
+69,51.92,Month-to-month,No,No,Electronic check,0,0,1,Service quality
+55,89.85,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+37,37.86,Two year,No,Yes,Mailed check,0,0,0,Not churned
+46,104.16,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+7,84.24,Month-to-month,Fiber optic,No,Credit card,0,0,1,Low engagement
+26,69.07,One year,DSL,Yes,Credit card,0,1,0,Not churned
+53,89.81,One year,Fiber optic,No,Credit card,1,0,0,Not churned
+31,41.71,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+69,70.48,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+48,47.29,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+3,73.13,Month-to-month,DSL,Yes,Mailed check,1,0,1,Price
+12,58.75,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+45,45.75,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+58,48.5,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+22,82.09,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Competitor
+29,55.55,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Service quality
+30,43.72,Two year,DSL,No,Mailed check,0,0,0,Not churned
+18,77.22,Month-to-month,DSL,No,Mailed check,0,1,1,Price
+67,84.04,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+37,70.94,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+25,41.65,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+68,102.77,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Price
+46,72.96,Month-to-month,Fiber optic,Yes,Electronic check,0,1,1,Service quality
+1,109.81,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+31,71.61,Two year,Fiber optic,No,Mailed check,1,0,1,Price
+49,97.61,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+67,32.82,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+38,65.19,One year,No,No,Electronic check,0,0,0,Not churned
+27,63.01,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+24,118.39,One year,DSL,No,Credit card,0,0,1,Competitor
+8,60.05,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Price
+7,43.37,Month-to-month,DSL,Yes,Credit card,0,0,1,Competitor
+31,60.9,Month-to-month,No,No,Mailed check,0,0,1,Price
+57,55.48,One year,DSL,No,Electronic check,0,0,0,Not churned
+30,73.56,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+11,49.41,Month-to-month,No,No,Mailed check,1,0,0,Not churned
+64,50.42,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+59,92.99,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+24,20.0,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+25,92.19,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+22,98.39,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+11,98.28,Month-to-month,DSL,No,Bank transfer,0,0,1,Competitor
+30,32.89,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+35,37.33,Two year,Fiber optic,No,Electronic check,1,0,0,Not churned
+50,71.02,Two year,No,Yes,Bank transfer,1,0,0,Not churned
+13,75.68,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Low engagement
+31,35.08,Month-to-month,DSL,Yes,Bank transfer,1,0,1,Price
+1,101.97,Month-to-month,No,No,Credit card,0,0,1,Competitor
+38,116.51,Month-to-month,DSL,No,Bank transfer,0,1,1,Price
+30,58.55,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+52,65.63,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+42,119.31,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Low engagement
+2,82.55,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+10,82.19,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Low engagement
+10,79.12,One year,DSL,Yes,Electronic check,0,0,1,Service quality
+60,24.24,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+53,48.94,Month-to-month,Fiber optic,No,Electronic check,1,1,1,Low engagement
+12,107.46,Month-to-month,No,No,Mailed check,1,0,0,Not churned
+66,45.71,Month-to-month,DSL,No,Bank transfer,0,0,1,Service quality
+39,101.9,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+63,90.38,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+15,52.38,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Price
+51,93.74,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+47,87.78,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Low engagement
+71,122.52,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+31,78.82,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+62,78.72,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+5,46.96,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+50,123.14,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+41,20.0,One year,No,No,Credit card,0,1,0,Not churned
+47,78.01,Two year,No,No,Credit card,0,0,0,Not churned
+58,84.13,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+62,85.74,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+6,86.16,Two year,DSL,Yes,Mailed check,1,0,1,Price
+64,73.02,Month-to-month,DSL,No,Electronic check,0,1,0,Not churned
+34,115.61,Month-to-month,DSL,Yes,Credit card,0,1,1,Service quality
+20,103.72,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+5,99.73,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+62,136.07,Two year,DSL,No,Mailed check,0,0,0,Not churned
+52,57.61,Month-to-month,No,No,Electronic check,0,0,0,Not churned
+43,69.68,Month-to-month,Fiber optic,No,Electronic check,1,1,1,Competitor
+4,79.6,Month-to-month,DSL,No,Mailed check,0,0,1,Service quality
+1,41.1,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+22,105.2,One year,Fiber optic,No,Bank transfer,0,0,1,Competitor
+15,64.44,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+55,77.61,Month-to-month,Fiber optic,No,Mailed check,0,1,0,Not churned
+57,85.0,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Service quality
+15,74.58,Month-to-month,DSL,Yes,Mailed check,0,0,1,Service quality
+25,50.4,One year,DSL,Yes,Credit card,0,1,0,Not churned
+5,82.96,Month-to-month,Fiber optic,No,Credit card,1,0,1,Price
+61,46.58,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Low engagement
+3,75.69,Two year,No,No,Credit card,1,1,1,Price
+44,64.53,One year,No,Yes,Electronic check,1,1,0,Not churned
+45,89.59,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+72,88.27,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+33,67.64,One year,No,Yes,Mailed check,0,1,0,Not churned
+55,90.6,Two year,No,Yes,Mailed check,0,0,0,Not churned
+20,92.25,Month-to-month,Fiber optic,No,Credit card,1,1,1,Service quality
+7,91.27,Month-to-month,DSL,No,Electronic check,0,1,1,Service quality
+60,38.76,Month-to-month,No,Yes,Mailed check,1,0,0,Not churned
+61,20.0,One year,DSL,No,Bank transfer,0,0,0,Not churned
+67,73.11,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+48,20.0,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+9,82.57,Month-to-month,DSL,Yes,Electronic check,0,0,0,Not churned
+16,36.85,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+41,85.46,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+38,45.36,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
+7,23.7,Two year,DSL,Yes,Electronic check,0,0,1,Price
+12,24.46,One year,DSL,No,Bank transfer,0,0,0,Not churned
+45,79.6,Month-to-month,DSL,Yes,Credit card,0,0,1,Service quality
+27,23.14,One year,Fiber optic,No,Mailed check,1,0,0,Not churned
+66,89.69,Month-to-month,Fiber optic,No,Credit card,0,1,0,Not churned
+54,80.0,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+34,110.46,One year,Fiber optic,No,Mailed check,0,0,1,Competitor
+33,108.8,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+8,111.61,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Competitor
+48,45.16,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+59,63.36,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+65,94.51,Month-to-month,DSL,No,Credit card,0,0,1,Price
+18,62.04,One year,No,No,Mailed check,0,0,0,Not churned
+51,78.07,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+28,41.0,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+7,87.42,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+11,75.52,Month-to-month,Fiber optic,No,Credit card,0,0,1,Service quality
+30,47.34,One year,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+1,107.5,One year,DSL,Yes,Mailed check,0,0,1,Service quality
+23,45.64,Two year,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+36,89.31,Two year,DSL,No,Electronic check,0,0,0,Not churned
+35,103.43,One year,No,Yes,Electronic check,0,0,1,Service quality
+64,73.97,One year,DSL,No,Bank transfer,0,0,0,Not churned
+65,72.85,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+29,101.17,Two year,Fiber optic,Yes,Electronic check,0,0,1,Low engagement
+25,109.31,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+71,72.84,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+54,58.5,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+13,45.79,Month-to-month,DSL,No,Mailed check,0,1,1,Low engagement
+34,57.39,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+43,114.12,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+61,29.19,One year,Fiber optic,Yes,Mailed check,0,1,1,Competitor
+37,56.93,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+17,38.99,Month-to-month,Fiber optic,Yes,Credit card,1,1,0,Not churned
+69,50.01,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+38,76.78,Two year,No,No,Electronic check,0,1,0,Not churned
+41,72.18,Month-to-month,DSL,No,Credit card,0,1,1,Low engagement
+46,63.6,Two year,No,Yes,Bank transfer,0,0,0,Not churned
+68,76.07,Month-to-month,DSL,Yes,Mailed check,0,0,1,Price
+28,79.45,Month-to-month,DSL,Yes,Bank transfer,1,0,0,Not churned
+63,34.48,Two year,DSL,Yes,Bank transfer,0,0,0,Not churned
+41,77.54,One year,Fiber optic,Yes,Bank transfer,0,1,1,Price
+64,54.43,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Service quality
+22,57.62,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+63,59.37,Month-to-month,DSL,Yes,Electronic check,0,0,1,Service quality
+72,41.94,Two year,No,Yes,Mailed check,0,0,0,Not churned
+37,27.64,Month-to-month,DSL,No,Bank transfer,1,0,0,Not churned
+50,70.74,Month-to-month,No,Yes,Credit card,0,0,0,Not churned
+60,85.51,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+46,61.48,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Service quality
+67,39.51,Month-to-month,DSL,No,Credit card,1,0,0,Not churned
+68,82.87,One year,DSL,No,Electronic check,0,1,0,Not churned
+13,105.1,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+32,71.52,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+59,117.84,Month-to-month,DSL,Yes,Electronic check,1,0,1,Service quality
+71,66.23,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+66,80.92,One year,DSL,No,Mailed check,0,0,0,Not churned
+7,71.11,One year,DSL,No,Mailed check,0,0,1,Price
+59,94.13,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+72,86.07,Month-to-month,Fiber optic,No,Electronic check,0,1,0,Not churned
+9,97.62,Month-to-month,DSL,No,Mailed check,0,1,1,Low engagement
+52,78.6,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+34,97.63,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+42,97.88,Month-to-month,No,No,Mailed check,0,0,1,Competitor
+70,69.77,Month-to-month,DSL,No,Credit card,1,0,1,Price
+26,63.91,Two year,DSL,Yes,Bank transfer,0,0,1,Low engagement
+20,26.84,Two year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+15,103.17,Month-to-month,No,No,Credit card,0,0,1,Price
+15,81.81,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+71,52.22,One year,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+18,88.79,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Service quality
+17,118.33,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+37,89.71,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+64,92.98,Month-to-month,Fiber optic,Yes,Mailed check,1,0,1,Competitor
+61,102.39,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+5,86.21,Two year,Fiber optic,No,Bank transfer,1,0,1,Service quality
+9,102.92,Month-to-month,DSL,No,Bank transfer,0,1,1,Service quality
+58,60.72,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+53,70.5,Month-to-month,No,No,Bank transfer,0,0,0,Not churned
+63,36.95,Month-to-month,No,No,Mailed check,0,1,1,Service quality
+13,67.01,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+18,70.34,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+72,63.98,Two year,DSL,No,Electronic check,0,1,0,Not churned
+71,67.9,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+48,32.31,Two year,No,No,Electronic check,1,1,0,Not churned
+27,73.46,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+55,100.32,Month-to-month,Fiber optic,Yes,Mailed check,1,0,1,Competitor
+12,97.42,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+47,72.74,Two year,Fiber optic,Yes,Electronic check,1,1,1,Service quality
+31,93.41,Two year,DSL,Yes,Credit card,1,0,0,Not churned
+62,69.56,One year,No,No,Bank transfer,0,0,0,Not churned
+71,90.33,Month-to-month,No,No,Credit card,0,1,0,Not churned
+31,85.77,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+9,72.6,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+71,29.65,Two year,DSL,Yes,Mailed check,0,0,0,Not churned
+50,21.05,Two year,No,Yes,Credit card,0,0,0,Not churned
+19,88.89,One year,DSL,No,Mailed check,0,1,0,Not churned
+10,50.31,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+27,93.06,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+50,124.87,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+23,94.4,Two year,DSL,No,Mailed check,0,0,0,Not churned
+12,69.47,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+28,99.44,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Service quality
+68,114.54,One year,DSL,Yes,Electronic check,0,1,0,Not churned
+23,74.16,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+66,105.42,Two year,DSL,No,Electronic check,0,0,0,Not churned
+30,81.51,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+71,87.01,Month-to-month,DSL,Yes,Credit card,1,0,1,Price
+69,48.43,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Price
+64,68.92,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+5,55.33,Month-to-month,DSL,No,Mailed check,0,0,1,Low engagement
+28,67.62,Two year,Fiber optic,No,Electronic check,0,1,1,Competitor
+59,57.9,Two year,DSL,No,Electronic check,1,0,1,Low engagement
+34,93.73,Month-to-month,No,Yes,Mailed check,0,1,0,Not churned
+44,48.33,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+23,57.07,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Competitor
+46,82.06,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Service quality
+36,66.18,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+61,59.47,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Competitor
+18,105.07,One year,Fiber optic,Yes,Bank transfer,0,1,1,Price
+15,67.52,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Competitor
+70,110.31,Month-to-month,DSL,No,Electronic check,1,0,0,Not churned
+37,49.1,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+31,20.0,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+10,76.5,Month-to-month,DSL,No,Bank transfer,0,1,1,Low engagement
+25,77.96,One year,Fiber optic,Yes,Bank transfer,1,0,1,Low engagement
+58,112.8,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+68,50.31,Month-to-month,DSL,Yes,Electronic check,0,0,0,Not churned
+6,79.32,Two year,Fiber optic,No,Electronic check,1,1,0,Not churned
+26,47.99,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+9,84.56,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Competitor
+31,99.39,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+5,80.84,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Competitor
+46,55.58,One year,No,No,Credit card,0,1,0,Not churned
+34,82.53,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+53,111.36,One year,DSL,Yes,Bank transfer,1,1,0,Not churned
+8,97.04,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Competitor
+31,60.43,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+55,42.68,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+17,75.81,One year,DSL,Yes,Electronic check,0,0,0,Not churned
+21,95.89,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+45,81.4,Month-to-month,No,No,Electronic check,0,1,1,Service quality
+57,55.36,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Low engagement
+13,53.51,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+29,92.17,One year,DSL,No,Electronic check,0,1,0,Not churned
+45,72.48,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Service quality
+67,44.48,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+47,55.41,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+38,88.03,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+47,85.14,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+8,62.91,One year,No,Yes,Bank transfer,0,0,0,Not churned
+26,87.25,Month-to-month,DSL,No,Bank transfer,0,0,1,Service quality
+41,66.83,Month-to-month,No,Yes,Credit card,1,0,0,Not churned
+29,45.06,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Service quality
+7,97.52,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+20,67.89,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+3,63.72,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+57,121.53,Month-to-month,No,Yes,Mailed check,0,0,1,Service quality
+43,105.41,Month-to-month,No,No,Mailed check,1,0,1,Service quality
+52,83.18,Month-to-month,DSL,No,Mailed check,0,1,1,Service quality
+40,40.32,One year,DSL,Yes,Bank transfer,1,1,0,Not churned
+50,95.8,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+43,74.66,Month-to-month,DSL,No,Mailed check,0,1,0,Not churned
+70,61.05,Two year,No,No,Bank transfer,0,1,0,Not churned
+24,28.9,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+64,120.0,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+7,41.74,Two year,DSL,Yes,Mailed check,0,0,1,Price
+31,110.59,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+70,78.13,Month-to-month,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+55,48.67,Month-to-month,DSL,No,Mailed check,0,0,1,Price
+38,89.92,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+47,54.21,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+54,53.2,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Competitor
+39,71.25,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+59,65.84,One year,DSL,No,Credit card,0,0,0,Not churned
+11,51.19,One year,Fiber optic,No,Credit card,0,0,1,Service quality
+50,76.61,Month-to-month,DSL,Yes,Credit card,0,1,1,Price
+36,87.41,Month-to-month,DSL,No,Electronic check,0,0,1,Low engagement
+52,100.19,Two year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+16,52.26,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+3,68.04,Month-to-month,No,No,Electronic check,0,0,1,Price
+59,41.8,Month-to-month,Fiber optic,No,Electronic check,1,1,0,Not churned
+4,105.95,One year,No,No,Mailed check,0,0,1,Price
+54,105.47,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Low engagement
+23,65.39,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Low engagement
+13,112.63,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+35,60.34,One year,No,No,Bank transfer,1,1,0,Not churned
+7,57.71,One year,DSL,No,Electronic check,0,0,0,Not churned
+54,59.84,One year,DSL,No,Mailed check,0,1,1,Price
+8,74.03,Month-to-month,Fiber optic,Yes,Bank transfer,1,1,1,Competitor
+55,81.82,One year,DSL,No,Bank transfer,1,1,0,Not churned
+57,66.21,Month-to-month,Fiber optic,No,Mailed check,1,0,1,Price
+31,88.05,Month-to-month,DSL,No,Electronic check,1,0,0,Not churned
+68,87.02,Month-to-month,No,No,Electronic check,0,1,1,Service quality
+62,114.24,One year,Fiber optic,No,Bank transfer,0,0,1,Service quality
+21,57.71,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+67,97.93,Two year,Fiber optic,No,Credit card,1,0,0,Not churned
+8,74.65,One year,DSL,No,Credit card,0,0,0,Not churned
+64,95.84,Month-to-month,DSL,No,Credit card,0,0,1,Price
+51,90.77,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+24,25.23,One year,DSL,No,Credit card,0,0,0,Not churned
+38,87.38,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+17,42.76,Month-to-month,DSL,No,Mailed check,0,0,1,Price
+44,92.7,Month-to-month,Fiber optic,Yes,Electronic check,1,0,0,Not churned
+5,86.12,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+37,72.98,Two year,DSL,No,Mailed check,0,0,0,Not churned
+51,94.44,Month-to-month,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+59,89.75,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+3,107.94,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+43,45.24,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+60,97.12,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+58,61.42,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+67,77.5,One year,DSL,No,Mailed check,1,1,0,Not churned
+48,69.93,Two year,DSL,Yes,Mailed check,0,0,0,Not churned
+26,74.46,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+50,87.79,Two year,DSL,No,Credit card,0,0,0,Not churned
+17,72.25,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+54,42.86,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+17,128.7,One year,Fiber optic,No,Credit card,1,1,1,Price
+42,80.33,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+32,71.31,Two year,DSL,No,Bank transfer,0,1,0,Not churned
+26,102.02,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+63,69.27,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Competitor
+29,63.24,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+46,121.19,Month-to-month,Fiber optic,No,Bank transfer,1,1,1,Service quality
+2,69.77,Month-to-month,DSL,No,Electronic check,1,0,1,Competitor
+51,119.17,Month-to-month,DSL,No,Bank transfer,0,1,0,Not churned
+3,133.12,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+41,45.38,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+34,38.51,One year,No,No,Bank transfer,0,0,1,Low engagement
+58,75.34,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Low engagement
+58,104.73,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+38,59.11,One year,DSL,No,Electronic check,0,1,0,Not churned
+51,63.13,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+8,41.3,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+28,108.78,Two year,Fiber optic,No,Electronic check,1,1,0,Not churned
+42,56.18,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Competitor
+35,52.73,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+23,99.6,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+61,94.42,Month-to-month,DSL,No,Mailed check,0,1,1,Competitor
+12,79.57,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Competitor
+57,50.36,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+16,68.13,Two year,DSL,No,Mailed check,0,1,0,Not churned
+44,60.29,Month-to-month,DSL,Yes,Bank transfer,1,0,0,Not churned
+40,69.6,One year,Fiber optic,No,Electronic check,0,1,0,Not churned
+62,104.77,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Service quality
+31,88.08,Two year,Fiber optic,No,Mailed check,0,1,0,Not churned
+71,44.75,One year,Fiber optic,Yes,Electronic check,1,0,1,Price
+8,39.63,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Competitor
+45,84.42,One year,Fiber optic,No,Bank transfer,0,0,1,Price
+12,89.77,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+70,58.81,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Competitor
+54,50.92,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+6,34.25,One year,No,Yes,Bank transfer,1,1,1,Price
+59,95.0,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+56,89.09,Month-to-month,Fiber optic,Yes,Mailed check,1,1,0,Not churned
+18,87.54,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+7,90.24,One year,DSL,No,Mailed check,0,0,1,Competitor
+8,63.63,One year,No,No,Credit card,0,0,1,Low engagement
+16,78.29,One year,No,No,Bank transfer,0,1,0,Not churned
+8,62.24,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+25,63.41,Two year,DSL,No,Mailed check,0,0,0,Not churned
+44,21.37,Month-to-month,Fiber optic,No,Bank transfer,1,0,0,Not churned
+9,73.07,Month-to-month,Fiber optic,No,Bank transfer,1,0,0,Not churned
+41,87.34,Month-to-month,No,Yes,Electronic check,0,1,1,Service quality
+52,94.65,Month-to-month,DSL,No,Bank transfer,0,1,1,Competitor
+13,49.03,Month-to-month,No,No,Bank transfer,0,1,1,Low engagement
+26,115.85,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+64,108.14,One year,Fiber optic,No,Credit card,0,0,1,Competitor
+13,56.16,Two year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+1,58.95,Two year,DSL,Yes,Credit card,0,0,1,Competitor
+16,94.73,Month-to-month,DSL,Yes,Credit card,0,0,1,Price
+38,73.43,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+2,63.19,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+52,61.03,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+70,69.47,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+32,106.52,Two year,Fiber optic,Yes,Mailed check,0,0,1,Price
+69,64.2,Month-to-month,Fiber optic,No,Credit card,1,0,0,Not churned
+23,72.54,Two year,DSL,No,Electronic check,0,0,0,Not churned
+19,100.28,One year,DSL,No,Bank transfer,0,1,0,Not churned
+57,111.35,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+51,68.52,Month-to-month,DSL,Yes,Bank transfer,1,0,1,Competitor
+5,60.43,One year,DSL,No,Electronic check,0,0,1,Service quality
+4,83.3,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+2,91.52,One year,Fiber optic,No,Mailed check,0,0,1,Service quality
+26,52.87,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+39,138.74,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+49,60.31,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+5,98.27,One year,No,Yes,Bank transfer,0,0,0,Not churned
+17,57.31,Two year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+64,98.23,Month-to-month,DSL,No,Bank transfer,0,0,1,Low engagement
+25,125.01,Month-to-month,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+1,65.11,One year,DSL,No,Credit card,0,0,1,Service quality
+10,32.41,Month-to-month,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+61,89.79,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+11,77.17,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+52,34.61,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+1,118.4,One year,Fiber optic,Yes,Mailed check,0,0,1,Price
+45,64.01,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+25,45.3,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+35,121.13,Month-to-month,Fiber optic,No,Credit card,0,1,0,Not churned
+31,81.54,One year,Fiber optic,No,Bank transfer,0,0,1,Competitor
+71,88.31,One year,No,Yes,Electronic check,0,1,0,Not churned
+31,87.92,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+71,128.57,Two year,DSL,Yes,Mailed check,0,0,0,Not churned
+21,80.09,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+51,47.96,Month-to-month,No,No,Credit card,0,1,0,Not churned
+39,20.0,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+40,62.04,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+2,115.08,Two year,Fiber optic,No,Credit card,1,1,0,Not churned
+13,58.74,Month-to-month,DSL,No,Bank transfer,0,0,1,Service quality
+30,60.32,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+27,112.13,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+45,89.28,Two year,DSL,No,Electronic check,0,0,0,Not churned
+1,62.0,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+56,83.87,Month-to-month,Fiber optic,Yes,Credit card,1,1,1,Competitor
+7,76.32,One year,No,No,Bank transfer,0,1,0,Not churned
+72,87.48,One year,No,No,Credit card,0,1,0,Not churned
+16,77.73,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+32,81.98,Month-to-month,DSL,No,Electronic check,0,1,0,Not churned
+29,45.23,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Competitor
+68,95.43,Month-to-month,Fiber optic,Yes,Mailed check,1,0,1,Competitor
+67,88.67,Two year,DSL,No,Electronic check,0,1,0,Not churned
+66,90.82,Two year,DSL,No,Electronic check,0,0,0,Not churned
+57,91.44,Month-to-month,Fiber optic,No,Credit card,0,1,1,Service quality
+11,74.58,One year,DSL,No,Electronic check,0,0,0,Not churned
+20,68.02,Month-to-month,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+37,20.0,Month-to-month,No,No,Mailed check,0,1,1,Competitor
+41,78.76,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+17,20.0,One year,Fiber optic,Yes,Credit card,0,0,1,Low engagement
+56,84.41,One year,DSL,Yes,Credit card,0,1,0,Not churned
+58,93.12,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+53,92.09,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+53,70.4,One year,DSL,No,Electronic check,0,0,0,Not churned
+61,96.57,One year,No,Yes,Electronic check,0,0,0,Not churned
+71,109.24,One year,DSL,No,Credit card,0,0,0,Not churned
+32,68.95,Two year,DSL,Yes,Bank transfer,0,1,0,Not churned
+5,72.43,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+68,107.03,One year,Fiber optic,Yes,Electronic check,1,0,0,Not churned
+32,80.1,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+37,134.54,Month-to-month,No,No,Electronic check,0,0,1,Low engagement
+27,68.94,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+54,84.08,One year,Fiber optic,No,Mailed check,0,1,0,Not churned
+48,53.46,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+11,82.44,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,1,Service quality
+39,63.38,One year,No,Yes,Mailed check,0,0,0,Not churned
+50,34.59,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+42,27.15,Two year,DSL,No,Electronic check,1,0,0,Not churned
+38,84.61,One year,DSL,No,Credit card,0,0,1,Competitor
+11,54.23,One year,Fiber optic,Yes,Credit card,0,1,1,Service quality
+24,72.27,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+68,73.27,Month-to-month,DSL,No,Credit card,0,0,1,Price
+52,64.1,One year,Fiber optic,No,Electronic check,0,0,1,Competitor
+24,117.29,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+28,69.26,Month-to-month,No,Yes,Electronic check,0,1,1,Price
+29,60.37,Month-to-month,DSL,No,Bank transfer,0,0,1,Competitor
+17,50.23,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+17,95.99,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+14,64.55,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+22,105.77,One year,Fiber optic,No,Mailed check,1,0,0,Not churned
+15,88.24,Month-to-month,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+28,63.01,One year,No,No,Bank transfer,1,1,0,Not churned
+35,85.99,Month-to-month,Fiber optic,No,Bank transfer,1,0,0,Not churned
+19,88.69,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+66,54.29,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+33,81.17,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+44,84.0,One year,DSL,Yes,Electronic check,1,0,0,Not churned
+60,77.24,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+16,90.53,One year,Fiber optic,No,Electronic check,1,0,1,Competitor
+61,71.74,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+71,114.86,Two year,Fiber optic,No,Electronic check,0,0,1,Price
+45,138.99,One year,DSL,No,Bank transfer,0,0,1,Competitor
+47,65.24,Month-to-month,DSL,No,Mailed check,0,1,1,Service quality
+40,27.61,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+25,84.98,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+44,86.81,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+30,79.37,One year,DSL,Yes,Credit card,0,1,0,Not churned
+37,44.09,Month-to-month,DSL,Yes,Credit card,1,0,1,Service quality
+11,84.81,Month-to-month,Fiber optic,No,Mailed check,1,0,1,Competitor
+6,96.89,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+32,54.91,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+8,121.47,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+60,54.78,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+35,95.18,Month-to-month,DSL,Yes,Mailed check,1,0,0,Not churned
+72,72.18,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+6,39.36,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+6,75.81,Two year,No,Yes,Credit card,0,1,0,Not churned
+10,72.93,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+25,142.34,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+46,103.19,Month-to-month,Fiber optic,No,Electronic check,1,1,0,Not churned
+27,123.81,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+69,113.7,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+72,77.33,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+3,60.74,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+47,121.46,Two year,DSL,Yes,Credit card,0,1,0,Not churned
+44,48.55,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+62,77.25,Month-to-month,No,Yes,Mailed check,0,1,1,Low engagement
+33,61.44,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+7,93.89,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+3,126.1,Two year,DSL,No,Credit card,0,0,0,Not churned
+12,70.99,Month-to-month,Fiber optic,No,Credit card,1,0,0,Not churned
+57,50.33,Two year,No,Yes,Mailed check,0,1,0,Not churned
+7,102.41,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+51,36.75,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+9,84.92,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+68,61.05,Month-to-month,Fiber optic,Yes,Credit card,0,1,1,Low engagement
+9,89.12,One year,Fiber optic,No,Mailed check,0,1,1,Low engagement
+48,87.36,One year,No,No,Electronic check,1,0,0,Not churned
+2,51.18,One year,DSL,No,Bank transfer,0,0,0,Not churned
+52,123.3,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+5,111.21,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Service quality
+26,53.79,One year,Fiber optic,No,Mailed check,0,1,0,Not churned
+62,47.98,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Low engagement
+42,66.16,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+25,43.42,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+45,49.49,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Price
+45,102.46,One year,No,Yes,Mailed check,0,1,0,Not churned
+9,76.96,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+34,94.99,Month-to-month,Fiber optic,Yes,Credit card,1,1,0,Not churned
+15,129.91,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+35,73.27,Month-to-month,Fiber optic,Yes,Electronic check,1,0,1,Service quality
+17,62.66,One year,No,Yes,Electronic check,0,1,1,Low engagement
+19,75.29,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+44,102.0,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Price
+34,81.98,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Competitor
+40,29.74,Month-to-month,DSL,Yes,Electronic check,0,1,1,Service quality
+9,59.24,Two year,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+24,39.42,One year,DSL,No,Mailed check,1,0,0,Not churned
+25,49.5,Two year,DSL,No,Mailed check,0,0,1,Service quality
+57,37.61,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+27,88.77,One year,Fiber optic,No,Mailed check,0,1,0,Not churned
+50,96.51,Month-to-month,DSL,No,Mailed check,0,0,1,Service quality
+62,71.99,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+11,49.4,One year,No,Yes,Electronic check,0,1,0,Not churned
+7,78.82,Month-to-month,DSL,No,Bank transfer,0,0,1,Service quality
+57,76.24,One year,No,No,Credit card,0,0,0,Not churned
+23,52.01,One year,No,No,Mailed check,1,0,0,Not churned
+23,54.73,One year,DSL,Yes,Mailed check,0,0,1,Low engagement
+72,72.66,Two year,Fiber optic,No,Bank transfer,1,0,0,Not churned
+34,68.89,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+45,60.45,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+14,75.39,One year,No,No,Mailed check,0,1,0,Not churned
+19,77.67,Month-to-month,Fiber optic,Yes,Electronic check,0,1,1,Service quality
+30,91.49,Month-to-month,Fiber optic,Yes,Electronic check,0,1,1,Price
+2,104.33,One year,DSL,Yes,Mailed check,0,0,1,Price
+17,66.65,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+72,86.09,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Low engagement
+53,93.13,Month-to-month,DSL,No,Credit card,1,0,1,Service quality
+43,32.58,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+43,75.61,Two year,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+25,67.48,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+64,82.11,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+34,125.56,One year,No,Yes,Bank transfer,0,0,0,Not churned
+12,68.86,Two year,Fiber optic,No,Mailed check,0,1,0,Not churned
+5,94.79,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,1,Service quality
+42,100.24,Month-to-month,Fiber optic,No,Credit card,0,1,1,Price
+9,89.5,Month-to-month,No,Yes,Bank transfer,1,0,0,Not churned
+34,89.75,Month-to-month,DSL,Yes,Credit card,1,1,1,Price
+61,47.2,One year,DSL,No,Bank transfer,0,0,1,Competitor
+35,72.45,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+44,76.38,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+55,71.49,One year,Fiber optic,No,Mailed check,0,1,0,Not churned
+30,57.92,Month-to-month,No,Yes,Mailed check,0,0,0,Not churned
+30,91.83,Two year,No,No,Credit card,0,0,0,Not churned
+6,74.69,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Service quality
+51,41.62,Month-to-month,Fiber optic,Yes,Mailed check,1,0,1,Competitor
+2,60.18,One year,Fiber optic,Yes,Mailed check,1,0,1,Competitor
+21,39.33,One year,DSL,No,Electronic check,0,1,0,Not churned
+20,38.78,Month-to-month,DSL,No,Mailed check,0,0,1,Low engagement
+10,92.65,One year,Fiber optic,No,Electronic check,0,1,0,Not churned
+55,86.86,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+58,115.96,Two year,Fiber optic,No,Mailed check,0,1,0,Not churned
+10,44.29,Two year,Fiber optic,No,Mailed check,0,1,0,Not churned
+38,88.45,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Low engagement
+18,87.88,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+18,89.45,Month-to-month,Fiber optic,Yes,Credit card,1,0,1,Price
+12,92.55,Two year,No,No,Credit card,0,0,0,Not churned
+33,89.35,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+70,76.66,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+46,56.41,One year,Fiber optic,Yes,Electronic check,0,1,0,Not churned
+1,100.58,Month-to-month,DSL,No,Credit card,0,0,0,Not churned
+18,20.0,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Competitor
+22,50.33,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+14,77.64,Month-to-month,No,No,Electronic check,0,1,1,Price
+13,49.33,One year,No,No,Electronic check,0,1,0,Not churned
+72,81.66,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+48,51.59,One year,Fiber optic,No,Bank transfer,0,0,1,Price
+14,110.09,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+38,61.3,Month-to-month,DSL,Yes,Bank transfer,1,0,0,Not churned
+25,54.87,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Service quality
+24,65.35,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+29,84.63,Two year,DSL,No,Electronic check,0,0,0,Not churned
+68,58.52,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Price
+63,44.4,One year,DSL,No,Credit card,0,0,0,Not churned
+40,64.94,Month-to-month,DSL,No,Mailed check,0,0,1,Service quality
+21,45.92,Month-to-month,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+64,68.16,Month-to-month,No,No,Electronic check,0,1,1,Price
+16,68.88,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+3,56.9,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+10,90.26,One year,Fiber optic,No,Credit card,0,0,1,Price
+39,100.03,Two year,Fiber optic,No,Mailed check,1,1,1,Competitor
+55,28.59,One year,DSL,Yes,Credit card,1,0,0,Not churned
+17,120.31,One year,Fiber optic,No,Bank transfer,0,0,1,Price
+41,76.64,One year,Fiber optic,No,Bank transfer,0,0,1,Service quality
+21,81.52,One year,Fiber optic,No,Bank transfer,0,0,1,Competitor
+7,40.35,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+47,22.69,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Service quality
+33,120.42,One year,DSL,No,Mailed check,0,1,1,Low engagement
+27,80.88,Month-to-month,Fiber optic,No,Credit card,1,0,1,Service quality
+72,105.18,One year,No,Yes,Bank transfer,1,0,0,Not churned
+70,91.09,Month-to-month,Fiber optic,No,Electronic check,1,1,0,Not churned
+67,46.25,One year,DSL,No,Electronic check,0,1,0,Not churned
+15,71.96,Month-to-month,Fiber optic,No,Credit card,1,1,1,Competitor
+41,76.56,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+29,74.98,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+17,71.89,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+39,93.09,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+43,52.94,Two year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+60,49.48,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+37,62.78,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+43,81.8,One year,Fiber optic,No,Bank transfer,1,1,0,Not churned
+70,58.7,Month-to-month,Fiber optic,Yes,Credit card,0,1,1,Service quality
+12,68.78,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+2,96.76,Month-to-month,DSL,No,Bank transfer,1,0,1,Service quality
+13,90.47,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+23,62.11,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+21,20.0,Month-to-month,No,Yes,Mailed check,0,0,0,Not churned
+30,43.77,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Competitor
+48,72.56,Two year,DSL,No,Credit card,1,0,1,Service quality
+53,87.48,Two year,DSL,No,Credit card,1,0,0,Not churned
+50,51.09,Month-to-month,Fiber optic,Yes,Credit card,1,1,1,Low engagement
+54,86.41,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Service quality
+38,63.64,One year,DSL,No,Mailed check,0,1,0,Not churned
+53,85.55,Month-to-month,No,Yes,Mailed check,1,1,1,Low engagement
+63,42.51,One year,No,No,Bank transfer,0,0,0,Not churned
+41,68.78,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+58,69.36,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+40,85.4,Month-to-month,DSL,No,Bank transfer,1,0,1,Price
+26,56.57,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Competitor
+21,79.32,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+62,44.85,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+63,63.92,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+14,20.0,Month-to-month,No,Yes,Electronic check,0,0,0,Not churned
+31,57.56,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+46,47.06,One year,Fiber optic,No,Credit card,1,0,0,Not churned
+26,86.26,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Competitor
+37,56.39,Two year,DSL,No,Credit card,0,0,0,Not churned
+58,83.19,Two year,DSL,Yes,Bank transfer,0,0,1,Competitor
+18,82.01,Month-to-month,DSL,Yes,Mailed check,1,0,1,Service quality
+53,65.71,Two year,DSL,No,Mailed check,0,0,0,Not churned
+30,80.08,One year,No,Yes,Bank transfer,0,0,0,Not churned
+23,128.53,Month-to-month,No,Yes,Electronic check,0,0,1,Service quality
+5,64.4,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+2,44.45,Month-to-month,Fiber optic,No,Credit card,1,0,1,Price
+15,59.69,One year,Fiber optic,No,Bank transfer,0,1,1,Service quality
+1,81.68,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Price
+39,87.0,Two year,DSL,Yes,Bank transfer,0,0,1,Competitor
+62,71.21,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+3,72.77,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Price
+11,71.38,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+63,20.0,One year,DSL,Yes,Electronic check,0,1,0,Not churned
+44,87.99,Two year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+56,78.47,One year,DSL,No,Credit card,0,1,0,Not churned
+43,85.78,Month-to-month,DSL,Yes,Electronic check,0,1,0,Not churned
+69,99.08,Month-to-month,Fiber optic,No,Bank transfer,0,0,0,Not churned
+17,92.08,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+61,101.97,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+33,75.4,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+3,61.84,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+31,89.5,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+30,36.55,Two year,DSL,Yes,Credit card,0,0,0,Not churned
+37,105.1,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+13,66.66,One year,DSL,No,Credit card,0,0,0,Not churned
+62,84.69,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+23,57.97,One year,DSL,Yes,Mailed check,0,0,0,Not churned
+66,75.59,Month-to-month,No,No,Credit card,0,0,1,Service quality
+72,95.51,Month-to-month,Fiber optic,Yes,Bank transfer,1,1,0,Not churned
+7,50.03,Month-to-month,Fiber optic,No,Bank transfer,0,1,0,Not churned
+53,41.9,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+31,70.49,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+38,50.49,Month-to-month,DSL,No,Bank transfer,1,0,1,Price
+22,110.02,Month-to-month,DSL,Yes,Electronic check,0,1,1,Low engagement
+29,68.74,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+57,72.21,Month-to-month,DSL,No,Electronic check,0,1,0,Not churned
+43,73.34,Month-to-month,Fiber optic,No,Credit card,0,1,0,Not churned
+25,51.96,Two year,DSL,Yes,Credit card,0,1,0,Not churned
+52,51.31,Month-to-month,DSL,No,Bank transfer,0,1,0,Not churned
+35,127.66,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+52,120.07,Month-to-month,No,Yes,Credit card,0,0,1,Service quality
+51,63.67,Month-to-month,DSL,Yes,Electronic check,0,1,1,Price
+63,74.95,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+46,90.07,Month-to-month,No,Yes,Bank transfer,0,0,1,Service quality
+54,63.36,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+54,48.92,One year,No,Yes,Electronic check,0,1,0,Not churned
+58,75.63,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+32,86.28,Month-to-month,No,No,Electronic check,0,0,1,Price
+19,106.34,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Price
+39,112.7,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+33,81.89,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Service quality
+20,91.39,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+18,77.34,One year,Fiber optic,No,Bank transfer,0,0,0,Not churned
+56,112.62,Month-to-month,DSL,No,Electronic check,0,1,1,Competitor
+43,49.89,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Competitor
+63,104.93,Month-to-month,DSL,Yes,Credit card,0,1,1,Service quality
+39,44.51,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Service quality
+22,84.22,One year,DSL,Yes,Credit card,1,1,0,Not churned
+62,98.92,Two year,Fiber optic,No,Credit card,1,0,0,Not churned
+36,74.84,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+1,67.99,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
+8,95.28,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Competitor
+38,74.78,Two year,DSL,Yes,Mailed check,1,1,0,Not churned
+9,53.38,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Competitor
+59,51.6,One year,DSL,No,Bank transfer,0,0,0,Not churned
+11,56.88,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Competitor
+35,86.23,Month-to-month,Fiber optic,No,Credit card,0,1,0,Not churned
+46,47.15,One year,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+2,89.63,Two year,No,No,Bank transfer,0,0,0,Not churned
+57,53.03,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+6,81.69,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Price
+10,59.36,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+4,57.56,Two year,Fiber optic,Yes,Mailed check,0,0,1,Low engagement
+72,75.99,One year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+32,60.92,One year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+26,85.89,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Competitor
+17,59.15,Two year,No,Yes,Electronic check,0,0,0,Not churned
+65,27.43,Month-to-month,DSL,No,Mailed check,0,0,1,Service quality
+44,25.13,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+72,38.43,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+72,95.26,Month-to-month,DSL,Yes,Mailed check,0,1,0,Not churned
+61,77.17,Month-to-month,Fiber optic,Yes,Credit card,1,0,1,Price
+56,47.62,One year,DSL,No,Electronic check,0,0,1,Service quality
+28,63.82,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Service quality
+25,99.22,Month-to-month,DSL,Yes,Bank transfer,0,0,1,Low engagement
+2,42.54,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+57,86.74,One year,No,No,Mailed check,0,1,0,Not churned
+37,93.46,Two year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+63,38.19,Month-to-month,DSL,Yes,Electronic check,0,1,1,Low engagement
+36,68.09,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+1,33.6,Month-to-month,Fiber optic,No,Electronic check,1,1,1,Price
+1,95.06,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+58,61.2,One year,Fiber optic,No,Mailed check,0,0,0,Not churned
+63,41.59,Month-to-month,Fiber optic,Yes,Credit card,0,1,1,Price
+26,76.16,Month-to-month,Fiber optic,No,Electronic check,0,0,0,Not churned
+11,71.18,Two year,No,No,Credit card,0,0,0,Not churned
+5,82.67,Two year,DSL,Yes,Electronic check,0,0,0,Not churned
+46,39.03,Month-to-month,Fiber optic,No,Bank transfer,1,0,1,Price
+60,120.99,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+19,83.57,Month-to-month,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+14,52.27,Two year,Fiber optic,No,Electronic check,1,0,1,Service quality
+30,111.17,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+57,77.02,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+34,54.39,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+38,65.77,One year,DSL,No,Electronic check,0,0,1,Service quality
+43,85.86,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Competitor
+39,87.43,Month-to-month,No,Yes,Mailed check,0,0,1,Service quality
+38,88.29,Two year,DSL,No,Bank transfer,0,0,0,Not churned
+6,82.6,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+27,94.84,One year,Fiber optic,No,Bank transfer,0,1,1,Price
+44,72.31,Month-to-month,DSL,No,Credit card,0,0,1,Service quality
+3,67.64,Month-to-month,No,Yes,Bank transfer,1,0,1,Service quality
+59,72.58,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Competitor
+10,102.63,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+1,81.01,Month-to-month,DSL,No,Credit card,0,1,0,Not churned
+45,32.88,Two year,No,No,Mailed check,0,1,0,Not churned
+47,46.78,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Service quality
+44,49.72,Month-to-month,DSL,No,Electronic check,0,0,1,Price
+41,76.78,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+49,114.69,One year,DSL,No,Credit card,0,0,0,Not churned
+27,34.93,Month-to-month,DSL,Yes,Mailed check,0,1,0,Not churned
+6,32.98,Two year,No,Yes,Credit card,0,0,0,Not churned
+53,34.79,Two year,DSL,No,Electronic check,0,0,0,Not churned
+18,71.78,Two year,Fiber optic,No,Bank transfer,0,1,1,Competitor
+6,58.87,Month-to-month,Fiber optic,No,Bank transfer,0,1,1,Price
+17,94.01,Month-to-month,No,Yes,Bank transfer,0,0,0,Not churned
+64,28.45,Month-to-month,DSL,No,Electronic check,1,0,0,Not churned
+59,83.35,One year,Fiber optic,No,Mailed check,0,1,1,Competitor
+8,58.82,Two year,DSL,No,Credit card,1,1,0,Not churned
+55,101.22,Month-to-month,DSL,Yes,Electronic check,0,1,0,Not churned
+40,75.6,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Price
+55,56.5,One year,Fiber optic,No,Mailed check,1,0,0,Not churned
+52,41.11,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+70,103.42,Month-to-month,No,Yes,Bank transfer,0,0,0,Not churned
+44,62.01,One year,DSL,Yes,Bank transfer,1,0,0,Not churned
+66,42.78,Two year,Fiber optic,No,Electronic check,0,0,0,Not churned
+56,51.85,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Price
+47,76.73,Two year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+28,79.42,One year,DSL,No,Bank transfer,1,1,0,Not churned
+37,58.61,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+66,68.77,One year,DSL,No,Mailed check,0,0,0,Not churned
+59,63.53,Month-to-month,No,No,Bank transfer,0,0,1,Service quality
+36,102.61,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+40,56.73,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+45,52.24,Month-to-month,DSL,No,Mailed check,0,1,0,Not churned
+56,46.5,Month-to-month,DSL,Yes,Mailed check,0,1,0,Not churned
+17,66.92,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Low engagement
+13,94.06,One year,Fiber optic,No,Electronic check,0,1,1,Competitor
+53,74.03,One year,Fiber optic,Yes,Electronic check,0,0,1,Price
+37,72.66,Month-to-month,DSL,No,Mailed check,0,1,0,Not churned
+40,100.27,One year,DSL,No,Mailed check,0,0,1,Service quality
+35,93.41,Month-to-month,No,No,Mailed check,1,0,1,Competitor
+51,79.25,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Low engagement
+35,122.78,Month-to-month,Fiber optic,Yes,Bank transfer,1,1,0,Not churned
+49,36.27,One year,Fiber optic,Yes,Bank transfer,0,0,1,Competitor
+38,105.49,One year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+4,92.02,One year,DSL,Yes,Credit card,0,0,0,Not churned
+45,42.68,Two year,Fiber optic,No,Bank transfer,0,1,0,Not churned
+6,104.2,Month-to-month,DSL,Yes,Mailed check,0,0,1,Price
+44,104.09,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Price
+6,70.44,Two year,Fiber optic,No,Mailed check,1,0,1,Low engagement
+69,54.38,Month-to-month,DSL,Yes,Bank transfer,0,0,0,Not churned
+18,60.49,Month-to-month,Fiber optic,No,Credit card,0,0,1,Price
+16,107.99,Month-to-month,No,No,Mailed check,0,1,0,Not churned
+1,86.73,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+11,48.24,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,1,Price
+3,111.07,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+53,98.41,One year,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+10,45.03,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Service quality
+18,81.82,Month-to-month,No,Yes,Electronic check,1,1,1,Service quality
+65,75.07,Month-to-month,No,No,Mailed check,0,1,1,Price
+21,77.47,Month-to-month,Fiber optic,Yes,Credit card,1,0,1,Service quality
+45,92.0,One year,DSL,Yes,Bank transfer,0,0,0,Not churned
+13,86.0,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+28,97.77,One year,No,No,Mailed check,0,1,0,Not churned
+35,71.0,Two year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+62,66.89,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Service quality
+30,71.91,One year,Fiber optic,No,Electronic check,0,0,0,Not churned
+29,20.0,One year,DSL,No,Credit card,0,1,1,Price
+71,68.8,Month-to-month,Fiber optic,Yes,Credit card,0,0,0,Not churned
+27,106.53,Month-to-month,No,No,Bank transfer,0,0,1,Competitor
+49,58.04,Two year,Fiber optic,Yes,Mailed check,0,0,1,Price
+68,41.6,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Service quality
+43,86.72,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+53,135.69,Two year,DSL,No,Bank transfer,0,1,0,Not churned
+42,63.39,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Low engagement
+53,86.17,Two year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+21,63.12,Two year,Fiber optic,Yes,Mailed check,0,0,1,Price
+42,43.54,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+64,63.7,Month-to-month,Fiber optic,Yes,Mailed check,0,0,1,Low engagement
+14,64.18,One year,Fiber optic,Yes,Mailed check,0,0,1,Price
+9,66.22,Month-to-month,DSL,Yes,Bank transfer,0,1,0,Not churned
+29,46.13,Month-to-month,DSL,No,Credit card,0,0,1,Price
+53,41.83,One year,DSL,Yes,Bank transfer,0,1,0,Not churned
+59,38.4,One year,Fiber optic,No,Electronic check,1,1,0,Not churned
+9,72.83,One year,Fiber optic,Yes,Bank transfer,1,0,1,Service quality
+47,74.75,Month-to-month,Fiber optic,No,Electronic check,0,1,0,Not churned
+36,98.8,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+42,96.58,Month-to-month,Fiber optic,Yes,Mailed check,0,1,1,Competitor
+16,53.15,Two year,Fiber optic,No,Mailed check,0,0,0,Not churned
+14,59.17,Month-to-month,Fiber optic,No,Credit card,1,0,1,Competitor
+40,56.46,Month-to-month,Fiber optic,No,Mailed check,1,0,1,Price
+42,40.62,One year,DSL,No,Credit card,0,0,0,Not churned
+15,60.66,Month-to-month,DSL,No,Electronic check,1,1,1,Low engagement
+16,36.74,Month-to-month,DSL,No,Mailed check,0,0,1,Price
+37,29.99,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+44,92.71,Month-to-month,DSL,Yes,Credit card,0,0,0,Not churned
+3,72.92,Month-to-month,DSL,Yes,Credit card,1,1,0,Not churned
+52,53.98,Month-to-month,DSL,Yes,Mailed check,0,0,1,Service quality
+18,86.7,Two year,Fiber optic,No,Credit card,0,0,0,Not churned
+56,88.49,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Low engagement
+53,107.91,One year,No,No,Credit card,0,0,0,Not churned
+63,63.38,Month-to-month,DSL,No,Electronic check,1,1,1,Competitor
+38,77.57,One year,DSL,Yes,Credit card,0,1,0,Not churned
+51,64.15,One year,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+36,59.26,Month-to-month,DSL,Yes,Bank transfer,1,0,0,Not churned
+23,97.96,One year,DSL,No,Electronic check,0,0,0,Not churned
+46,84.57,Month-to-month,Fiber optic,No,Mailed check,0,0,1,Price
+49,48.4,Month-to-month,DSL,Yes,Electronic check,0,0,1,Competitor
+38,74.72,Two year,Fiber optic,No,Credit card,1,0,0,Not churned
+21,89.01,Two year,DSL,No,Bank transfer,1,1,0,Not churned
+19,69.53,One year,DSL,Yes,Credit card,0,0,0,Not churned
+67,72.15,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+65,130.9,One year,Fiber optic,Yes,Mailed check,1,0,0,Not churned
+56,53.18,Month-to-month,DSL,No,Credit card,1,0,1,Competitor
+23,58.72,One year,Fiber optic,No,Mailed check,0,1,0,Not churned
+34,110.37,One year,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+2,77.28,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Competitor
+42,70.76,Month-to-month,DSL,Yes,Credit card,1,0,1,Competitor
+14,43.57,One year,Fiber optic,No,Mailed check,1,0,0,Not churned
+72,82.31,Two year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+30,87.75,Two year,Fiber optic,Yes,Credit card,1,0,1,Low engagement
+4,102.4,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Service quality
+1,106.73,Month-to-month,DSL,No,Bank transfer,1,0,1,Price
+50,83.16,Month-to-month,No,No,Bank transfer,0,0,1,Price
+40,58.63,One year,DSL,No,Electronic check,0,0,0,Not churned
+51,45.12,Month-to-month,DSL,No,Electronic check,0,0,1,Competitor
+69,111.87,One year,Fiber optic,Yes,Credit card,0,1,0,Not churned
+23,60.65,One year,Fiber optic,No,Credit card,0,0,0,Not churned
+41,103.99,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Competitor
+11,93.11,Two year,Fiber optic,No,Credit card,0,0,1,Service quality
+15,68.86,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+22,109.86,Two year,DSL,No,Mailed check,0,1,0,Not churned
+5,73.86,One year,Fiber optic,No,Credit card,0,1,1,Low engagement
+9,106.79,Two year,Fiber optic,Yes,Bank transfer,0,0,1,Low engagement
+39,69.43,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Service quality
+36,67.66,Month-to-month,No,No,Credit card,0,0,1,Price
+50,72.83,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+47,126.9,One year,DSL,Yes,Credit card,0,1,0,Not churned
+47,85.46,Month-to-month,DSL,Yes,Credit card,0,0,1,Competitor
+19,74.79,Month-to-month,DSL,Yes,Mailed check,1,1,0,Not churned
+41,35.77,One year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+26,57.8,One year,Fiber optic,Yes,Electronic check,0,1,1,Price
+27,43.66,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Price
+36,24.28,Month-to-month,No,No,Credit card,0,0,1,Low engagement
+28,53.81,Two year,DSL,No,Mailed check,0,0,0,Not churned
+10,123.27,Two year,No,Yes,Bank transfer,0,0,0,Not churned
+63,103.45,Month-to-month,Fiber optic,No,Credit card,0,0,1,Competitor
+29,99.88,Month-to-month,DSL,Yes,Credit card,0,1,0,Not churned
+4,63.52,Two year,Fiber optic,Yes,Bank transfer,1,0,0,Not churned
+47,59.64,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+22,33.63,One year,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+57,96.7,Month-to-month,Fiber optic,No,Electronic check,0,1,1,Price
+21,66.84,Month-to-month,Fiber optic,No,Mailed check,0,1,1,Service quality
+62,69.42,Month-to-month,No,No,Bank transfer,0,1,1,Price
+71,91.29,One year,DSL,Yes,Mailed check,0,1,0,Not churned
+39,47.17,Month-to-month,Fiber optic,No,Credit card,0,0,0,Not churned
+37,99.62,Month-to-month,No,No,Electronic check,0,0,1,Low engagement
+12,34.5,Month-to-month,Fiber optic,Yes,Credit card,0,1,0,Not churned
+14,35.91,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,0,Not churned
+15,99.35,One year,No,No,Electronic check,0,1,0,Not churned
+62,82.89,Month-to-month,Fiber optic,Yes,Credit card,1,0,1,Service quality
+63,79.59,Month-to-month,Fiber optic,Yes,Mailed check,0,1,0,Not churned
+27,26.07,Month-to-month,No,Yes,Electronic check,0,1,0,Not churned
+61,94.04,One year,Fiber optic,Yes,Credit card,0,0,0,Not churned
+28,108.42,One year,Fiber optic,Yes,Bank transfer,0,0,1,Service quality
+12,65.5,Month-to-month,Fiber optic,Yes,Electronic check,0,1,1,Competitor
+25,63.23,Month-to-month,DSL,No,Bank transfer,0,0,0,Not churned
+30,118.33,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+11,54.7,Month-to-month,DSL,No,Bank transfer,0,0,1,Price
+49,21.49,Month-to-month,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+33,87.61,Month-to-month,Fiber optic,No,Electronic check,1,0,0,Not churned
+54,54.89,Month-to-month,DSL,No,Mailed check,0,0,1,Competitor
+40,93.11,Month-to-month,Fiber optic,Yes,Bank transfer,0,1,1,Service quality
+44,57.55,Month-to-month,DSL,No,Electronic check,0,1,0,Not churned
+33,67.93,Two year,Fiber optic,Yes,Mailed check,0,0,0,Not churned
+43,63.96,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+28,56.7,Two year,Fiber optic,No,Electronic check,0,1,0,Not churned
+25,76.05,Month-to-month,No,Yes,Mailed check,0,0,1,Low engagement
+17,110.51,Month-to-month,Fiber optic,No,Electronic check,1,0,1,Low engagement
+62,48.99,One year,Fiber optic,Yes,Electronic check,0,0,0,Not churned
+62,84.31,Month-to-month,Fiber optic,No,Mailed check,0,0,0,Not churned
+61,59.96,Month-to-month,DSL,No,Mailed check,0,0,0,Not churned
+63,71.16,Two year,No,Yes,Electronic check,0,0,0,Not churned
+19,95.52,Month-to-month,DSL,No,Credit card,1,1,1,Competitor
+41,75.1,Month-to-month,DSL,Yes,Bank transfer,1,1,1,Price
+70,114.61,One year,DSL,No,Mailed check,0,0,0,Not churned
+52,37.02,One year,Fiber optic,Yes,Credit card,1,0,0,Not churned
+11,30.07,One year,DSL,No,Mailed check,1,0,0,Not churned
+66,66.98,Month-to-month,DSL,No,Electronic check,0,0,0,Not churned
+42,80.22,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Price
+12,100.05,One year,DSL,Yes,Electronic check,0,1,1,Service quality
+12,57.25,Month-to-month,DSL,Yes,Bank transfer,0,1,1,Competitor
+10,72.77,One year,DSL,No,Mailed check,1,0,1,Service quality
+17,50.21,Month-to-month,DSL,No,Credit card,0,0,1,Competitor
+15,97.74,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Price
+72,97.45,Two year,DSL,No,Bank transfer,0,1,0,Not churned
+43,80.8,Month-to-month,DSL,No,Electronic check,0,1,1,Competitor
+51,72.01,Month-to-month,Fiber optic,Yes,Bank transfer,0,0,0,Not churned
+6,72.89,Month-to-month,DSL,No,Electronic check,0,0,1,Service quality
+51,48.54,One year,No,Yes,Electronic check,0,0,0,Not churned
+53,34.44,One year,DSL,No,Bank transfer,0,1,1,Service quality
+1,94.74,Month-to-month,Fiber optic,Yes,Electronic check,0,0,1,Service quality
+4,85.27,One year,DSL,No,Mailed check,1,0,0,Not churned
+37,82.39,Month-to-month,Fiber optic,No,Electronic check,0,0,1,Service quality
+2,57.19,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Price
+27,45.53,Month-to-month,DSL,No,Electronic check,0,1,1,Price
+70,93.35,Month-to-month,Fiber optic,No,Bank transfer,0,0,1,Low engagement
+68,80.72,One year,Fiber optic,No,Electronic check,0,0,1,Low engagement
+26,67.63,Month-to-month,No,Yes,Electronic check,0,0,0,Not churned
+72,103.93,Month-to-month,Fiber optic,Yes,Credit card,0,0,1,Low engagement
+41,115.17,Month-to-month,Fiber optic,Yes,Credit card,1,1,0,Not churned
+38,114.23,One year,DSL,No,Mailed check,0,1,1,Competitor
+35,62.06,Month-to-month,DSL,Yes,Mailed check,0,0,0,Not churned
